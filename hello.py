@@ -1,1 +1,1 @@
-print('Hello world')
+print(hey sum 7th aug)
